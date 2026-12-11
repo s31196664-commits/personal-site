@@ -1,0 +1,20 @@
+.music .music-button img,.music.playing .music-button img {
+  animation:none!important;
+  transition:transform .7s cubic-bezier(.22,1,.36,1);
+  transform:rotate(0deg);
+  will-change:auto;
+}
+.music.playing .music-button img { transition:none; will-change:transform; }
+.music .song { padding-right:0; }
+.music { right:36px; bottom:34px; }
+.music .visualizer span,.music .visualizer.playing span { opacity:.9; transition:none; }
+.music .visualizer span::after { height:var(--bar-size,0px); transition:height .7s cubic-bezier(.22,1,.36,1); }
+.music .visualizer.playing span::after { transition:height .07s linear; }
+.music .visualizer.playing.fallback span::after { animation:none; }
+.music .player-panel[aria-hidden=true] { visibility:hidden; transition:opacity .25s ease,transform .25s ease,visibility 0s .25s; }
+.music .player-panel[aria-hidden=false] { visibility:visible; transition:opacity .25s ease,transform .25s ease; }
+@media(max-width:720px) { .music { right:30px; bottom:30px; } }
+@media(prefers-reduced-motion:reduce) {
+  .music .music-button img { transition:none; }
+  .music .visualizer span::after { transition:none; }
+}

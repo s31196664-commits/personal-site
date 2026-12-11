@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "Cloud",
+    "name": "资源目录",
+    "link": "https://example.com/"
+  },
+  {
+    "icon": "Robot",
+    "name": "实验室",
+    "link": "https://example.org/"
+  },
+  {
+    "icon": "Film",
+    "name": "演示短片",
+    "link": null
+  }
+]

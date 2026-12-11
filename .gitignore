@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+.env.local
+.env.*.local
+kugou-lyrics.local.json
+*.zip

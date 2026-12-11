@@ -1,0 +1,16 @@
+[
+  {
+    "id": "demo-one",
+    "title": "Soft Signals",
+    "artist": "演示合成音轨",
+    "cover": true,
+    "localLyricsOnly": true
+  },
+  {
+    "id": "demo-two",
+    "title": "夜航",
+    "artist": "演示合成音轨",
+    "cover": true,
+    "localLyricsOnly": true
+  }
+]
